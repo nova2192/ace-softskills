@@ -1,7 +1,34 @@
-h1 {
-    color: red;
+body {
+    text-align: center;
+
+    .title {
+        color: darkblue;
+    }
+    
+    .desigs {
+        color: darkgreen;
+    }
+
+    .intro {
+        color: saddlebrown;
+    }
+
+    .education {
+        text-align: left;
+        color: darkred;
+    }
+
+    .experience {
+        text-align: left;
+        color: darkorange;
+    }
+
+    .inputs {
+        text-align: center;
+        margin-top: 20px;
+        color: darkviolet;
+    }
+
 }
 
-.try {
-    color: aquamarine;
-}
+
